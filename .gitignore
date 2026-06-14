@@ -1,0 +1,12 @@
+.env
+backend/.env
+__pycache__/
+backend/__pycache__/
+venv/
+backend/storage/uploads/*
+backend/storage/extracted_images/*
+extracted_images/*
+frontend/node_modules/
+frontend/.next/
+.DS_Store
+*.pyc
